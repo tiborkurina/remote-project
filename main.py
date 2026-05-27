@@ -11,3 +11,6 @@ def validateEmail(email):
 
 def validateName(user):
     pass
+
+def demoFunc(x):
+    pass
