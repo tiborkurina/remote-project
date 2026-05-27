@@ -5,5 +5,5 @@ def loginuser(email,password):
     return True
 
 def validateEmail(email):
-    logs("Bezpecne validujem email...")
+    logs("Bezpecne validujem email...")    # business body
     return email
