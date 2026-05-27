@@ -8,3 +8,6 @@ def loginuser(email,password):
 def validateEmail(email):
     logs("Bezpecne validujem email...")    # business body
     return email
+
+def validateName(user):
+    pass
