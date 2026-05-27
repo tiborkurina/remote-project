@@ -15,3 +15,5 @@ def validateName(user):
 def demoFunc(x):
     pass
 ### koment
+### koment2
+### koment3
