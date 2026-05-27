@@ -15,6 +15,9 @@ def validateName(user):
 def demoFunc(x):
     pass
 ### koment
+
 ### koment2
 
 def  test: pass
+
+def master: pass
