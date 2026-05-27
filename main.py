@@ -16,4 +16,5 @@ def demoFunc(x):
     pass
 ### koment
 ### koment2
-### koment4
+
+def  test: pass
