@@ -1,5 +1,6 @@
 def loginuser(email,password):
     logs('prihlasujem usera...')
+    logs('novy log..')
     validateEmail(email)
     checkpassword(password)
     return True
